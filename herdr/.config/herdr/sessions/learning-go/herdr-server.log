@@ -390,3 +390,5 @@
 2026-12-14T17:22:19.333638Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
 2026-12-14T17:52:19.318402Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
 2026-12-14T17:52:19.319649Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
+2026-12-14T21:08:26.178844Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="letta"
+2026-12-14T21:08:26.179075Z  WARN herdr::detect::manifest_update: skipping unknown remote manifest agent agent="muse"
