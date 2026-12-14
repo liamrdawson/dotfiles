@@ -4,7 +4,7 @@
     {
       "id": "w1",
       "custom_name": null,
-      "identity_cwd": "/Users/liam/Development/tutorials",
+      "identity_cwd": "/Users/liam/Development/tutorials/go/learn-go-with-tests/concurrency",
       "public_pane_numbers": {
         "2": 2,
         "1": 1
@@ -20,7 +20,7 @@
           "layout": {
             "Split": {
               "direction": "Vertical",
-              "ratio": 0.8301887,
+              "ratio": 0.8113208,
               "first": {
                 "Pane": 1
               },
@@ -31,10 +31,10 @@
           },
           "panes": {
             "2": {
-              "cwd": "/Users/liam/Development/tutorials/go/learn-go-with-tests/concurrency"
+              "cwd": "/Users/liam/Development/tutorials/go/learn-go-with-tests/select"
             },
             "1": {
-              "cwd": "/Users/liam/Development/tutorials"
+              "cwd": "/Users/liam/Development/tutorials/go/learn-go-with-tests/concurrency"
             }
           },
           "zoomed": false,

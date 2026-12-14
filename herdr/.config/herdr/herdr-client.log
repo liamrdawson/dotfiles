@@ -84,3 +84,7 @@ expected newline, `#`
 2026-08-28T10:31:55.530685Z  INFO herdr::client: connecting to server path=/Users/ldawson/.config/herdr/herdr-client.sock
 2026-08-28T10:31:55.773711Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
 2026-08-28T10:32:04.672847Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=84288
+2026-10-29T13:47:40.316082Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=85222
+2026-10-29T13:47:40.316224Z  INFO herdr::client: connecting to server path=/Users/liam/.config/herdr/herdr-client.sock
+2026-10-29T13:47:40.339975Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-10-29T13:47:47.966689Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=85222

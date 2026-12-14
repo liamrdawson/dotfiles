@@ -97,3 +97,5 @@ def "config v" [] {
 # needs to stay at the end of config according to: https://starship.rs/
 mkdir ($nu.data-dir | path join "vendor/autoload")
 starship init nu | save -f ($nu.data-dir | path join "vendor/autoload/starship.nu")
+# Source JJ completions
+source scripts/completions-jj.nu
