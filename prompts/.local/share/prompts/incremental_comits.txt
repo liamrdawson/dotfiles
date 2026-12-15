@@ -1,0 +1,1 @@
+Break this work down into incremental comits on top of each other. We don't want anything too small, but we don't want one mega commit either. We want to prioritise each commit shipping incremental work that is reviewable.

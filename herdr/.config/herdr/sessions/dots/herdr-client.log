@@ -1,0 +1,12 @@
+2026-12-15T12:57:41.588455Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=84926
+2026-12-15T12:57:41.588521Z  INFO herdr::client: connecting to server path=/Users/ldawson/.config/herdr/sessions/dots/herdr-client.sock
+2026-12-15T12:57:41.720907Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-12-15T12:57:45.819771Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=84926
+2026-12-15T12:57:49.799437Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=85097
+2026-12-15T12:57:49.799493Z  INFO herdr::client: connecting to server path=/Users/ldawson/.config/herdr/sessions/dots/herdr-client.sock
+2026-12-15T12:57:49.919559Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-12-15T14:02:31.669350Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=85097
+2026-12-15T14:07:38.010120Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=43741
+2026-12-15T14:07:38.010413Z  INFO herdr::client: connecting to server path=/Users/ldawson/.config/herdr/sessions/dots/herdr-client.sock
+2026-12-15T14:07:38.169117Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
+2026-12-15T14:19:28.677739Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=43741

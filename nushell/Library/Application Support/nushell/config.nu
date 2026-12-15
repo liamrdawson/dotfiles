@@ -69,8 +69,36 @@ def lsr [depth: int = 1] {
 def f [query?: string] {
     ( fzf --query (  $query | default '' )
         --preview 'bat --color=always --style=numbers --line-range=:500 {}' 
-        --height 90% 
+        --height "90%" 
         --border )
+}
+
+# Pick a saved prompt, preview on top, copy contents to clipboard
+def "prompt" [] {
+  let dir = ($env.HOME | path join dotfiles prompts .local share prompts)
+  let preview = $"bat --color=always --wrap=auto --style=plain --line-range=:500 ($dir)/"
+  try {
+    let name = (
+      with-env { SHELL: "/bin/bash" } {
+        ls $dir
+        | where type == file
+        | get name
+        | path basename
+        | str join (char nl)
+        | ( ^fzf
+          --height "75%"
+          --popup "40%,60%"
+          --margin "12%"
+          --padding 1
+          --border rounded
+          --preview ($preview + "{}")
+          --preview-window "up,70%,border-bottom,rounded,wrap" )
+      }
+      | str trim
+    )
+    open ($dir | path join $name) | ^pbcopy
+    print $"Copied ($name) to clipboard"
+  }
 }
 
 # 1. Search for text in files using Ripgrep
@@ -84,7 +112,7 @@ def fg [query?: string] {
         --bind $"change:reload:sleep 0.1; ($rg_prefix) {q} || true" 
         --delimiter : 
         --preview 'bat  --color=always --line-range=:500 {1}' 
-        --height 90% 
+        --height "90%" 
         --preview-window 'right,50%,border-bottom,+{2}+3/3,~3' 
         --bind 'enter:become(nvim {1} +{2})' )
 }
